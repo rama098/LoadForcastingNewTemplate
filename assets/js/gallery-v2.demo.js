@@ -1,0 +1,2 @@
+import PhotoSwipeLightbox from '../assets/plugins/photoswipe/dist/photoswipe-lightbox.esm.js';
+const lightbox = new PhotoSwipeLightbox({ gallery: '#gallery', children: 'a', pswpModule: () => import('../assets/plugins/photoswipe/dist/photoswipe.esm.js') }); lightbox.init();

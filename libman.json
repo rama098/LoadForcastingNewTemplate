@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "jquery@3.7.1",
+      "destination": "assets/js/jquery/"
+    },
+    {
+      "library": "highcharts@11.4.8",
+      "destination": "assets/highcharts/"
+    },
+    {
+      "library": "handsontable@14.6.1",
+      "destination": "assets/handsontable/"
+    },
+    {
+      "library": "tabulator@6.3.0",
+      "destination": "assets/tabulator/"
+    },
+    {
+      "library": "tabulator-tables@6.3.0",
+      "destination": "assets/tabulator-tables/"
+    }
+  ]
+}
